@@ -1,0 +1,2478 @@
+{
+  "version": 1,
+  "settings": {
+    "focusDuration": 25,
+    "breakDuration": 5,
+    "theme": "auto",
+    "timerTags": []
+  },
+  "tags": [
+    {
+      "id": "tag_mwsi64tafvk7",
+      "name": "belajarBlender"
+    },
+    {
+      "id": "tag_mwsi68lwf6db",
+      "name": "learningLog"
+    },
+    {
+      "id": "tag_mwsk060ugg1l",
+      "name": "pertanyaan"
+    },
+    {
+      "id": "tag_mwvx795lnn7p",
+      "name": "belajarGodot"
+    },
+    {
+      "id": "tag_mwx0hfau8wsb",
+      "name": "belajarGDScript"
+    }
+  ],
+  "events": [
+    {
+      "id": "event_mwsi2sscif0b",
+      "type": "focus_started",
+      "timestamp": "2026-11-23T00:01:01.500Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 1,
+        "plannedDuration": 25,
+        "tagIds": [],
+        "tagId": null
+      }
+    },
+    {
+      "id": "event_mwsi64tabp8h",
+      "type": "tag_created",
+      "timestamp": "2026-11-23T00:03:37.054Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "tagId": "tag_mwsi64tafvk7",
+        "name": "belajarBlender"
+      }
+    },
+    {
+      "id": "event_mwsi68lwjzbb",
+      "type": "tag_created",
+      "timestamp": "2026-11-23T00:03:41.972Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "tagId": "tag_mwsi68lwf6db",
+        "name": "learningLog"
+      }
+    },
+    {
+      "id": "event_mwsi6ftoir94",
+      "type": "focus_tagged",
+      "timestamp": "2026-11-23T00:03:51.326Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "tagIds": [
+          "tag_mwsi68lwf6db"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwsi6jkez9ap",
+      "type": "focus_tagged",
+      "timestamp": "2026-11-23T00:03:56.174Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwsi9h360x3m",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:06:12.930Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "title": "Antarmuka",
+        "content": "- 3d view port : berfungsi untuk menampilkan apa yang lagi kita kerjakan\n- outliner\n- properties\n- timeline",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsii0dl3dng",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:12:51.177Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "title": "navigasi 3d view port",
+        "content": "- klik kiri mouse : berfungsi untuk memilih objek\n- klik tengah mouse : untuk mengubah sudut pandang\n- scroll whele : zoom in / zoom out\n- klik tengah mouse + tahan shift + geser mouse = panning\n*  panning : gerakan menggeser sudut pandang kamera (viewport) secara horizontal (kiri/kanan) atau vertikal (atas/bawah) tanpa mengubah sudut kemiringan (orbit) maupun jarak (zoom).\n\n- pencet (`) (dibawah tombol esc)  : shortcut untuk pindah sudut pandang",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsik7f7w3fj",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:14:33.619Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "title": "menambah jendela baru",
+        "content": "arahkan kursor ke sudut kiri atas, sampai kursor berubah menjadi tanda (+), klik kiri , tahan sambil menggeser kursor kekanan",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsiufu6zgv4",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:22:31.086Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "title": "menampilkan gambar referensi",
+        "content": "di header, klik editor type, ganti 3d view port jadi image editor\n\nmenambahkan gambar : klik open lalu pilih gambar referensinya.",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsiwnrd1v4z",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:24:14.665Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "title": "Modeling",
+        "content": "semua 3d desain dimulai dari tahap pemodelan\nproses membuat objek 3dnya, biasanya dimulai dari bentuk bentuk dasar seperti kubus, silinder, bola dan sebagainya.",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsiyy747a7e",
+      "type": "focus_completed",
+      "timestamp": "2026-11-23T00:26:01.504Z",
+      "sessionId": "session_1",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwsiyy74yx98",
+      "type": "break_started",
+      "timestamp": "2026-11-23T00:26:01.504Z",
+      "sessionId": "session_1",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 1,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsj5dld5ukd",
+      "type": "break_completed",
+      "timestamp": "2026-11-23T00:31:01.393Z",
+      "sessionId": "session_1",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsj5gpmvbt4",
+      "type": "focus_started",
+      "timestamp": "2026-11-23T00:31:05.434Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 2,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwsjaisp2vwb",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:35:01.417Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "s = scale\ns + geser mouse : untuk menyesuaikan ukuran objek\nklik kiri : untuk menetapkan ukuran baru objek\nklik kanan : untuk kembali ke ukuran lama objek\n\nkalau hanya ingin mengubah ukuran sisi tertentu saja, kita bisa mengatur hanya ukuran per sumbu.\n\ncontoh, ingin mengecilkan ukuran objek, berdasarkan sumbu y\ns + y + geser\n\nbisa juga sebaliknya, mengecilkan semua ukuran objek kecuali yang sumbu y nya\ns + shift + y + geser",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjek3cwtkp",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:38:09.720Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "tapi itu hanya untuk ukuran yang kira kira saja,\nkalau membutuhkan ukuran yang lebih tepat, bisa pakai bantuan properties editor\n\nn : untuk memunculkan properties editor\nkalau udah kebuka, untuk mengubah ukuran bisa pilih menu Item > Scale\n\nkalau mau langsung juga bisa\ncontoh kalau mau mengubah ukuran balok jadi lebar 3 meter tinggal :\ns + y + 3",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjiltnborq",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:41:18.587Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "shift + a : menambahkan objek baru\n\nmenambahkan objek kubus\nshift + a >mesh > cube",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjm5ivzidp",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:44:04.087Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "setiap kita menjalankan 1 tool\nakan ada operation panel di pojok kiri bawah \n\nkalau mau mengubah sekaligus, drag ketiga skala yang ada untuk memilih semuanya, lalu ubag angkanya ke ukuran skala yang diinginkan",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjoxlx3lds",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:46:13.797Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "g : memindahkan objek\n\nkita bisa mengunci perpindahan objek\nsama seperti pada s (scale) kita bisa kunci di salah satu sumbu atau semua sumbu kecuali\n\ncontoh :\nmengunci supaya objek bergerak hanya mengikuti sumbu y:\ng + y\n\nmengunci supaya objek bergerak ke semua arah kecuali ke sumbu y:\ng + shift + y",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjtmtkbwtq",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:49:53.096Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "outliner",
+        "content": "isinya daftar dari objek objek yang ada di view port\n\nbisa pilih objek atau menyembunyikan objek dari outliner",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjud7nkbfx",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:50:27.299Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "bisa mengganti nama objek di outliner untuk memudahkan dalam membedakannya",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsjzr1wb114",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:54:38.516Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "scale",
+        "content": "perubahan skala pada objek harus dijadikan permanen dulu.\n\nkalau dilihat di objek editor, tanda kalau skala objek sudah permanen, adalah semua skalanya bernilai 1\n\ncara membuat skala jadi permanen :\npilih objek, tekan ctrl + a > scale",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsk060utqbj",
+      "type": "tag_created",
+      "timestamp": "2026-11-23T00:54:57.918Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "tagId": "tag_mwsk060ugg1l",
+        "name": "pertanyaan"
+      }
+    },
+    {
+      "id": "event_mwsk0wdvuufa",
+      "type": "note_created",
+      "timestamp": "2026-11-23T00:55:32.084Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kenapa skala objek harus dipermanenkan dulu?",
+        "tags": [
+          "tag_mwsk060ugg1l",
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsk1m1i61yf",
+      "type": "focus_completed",
+      "timestamp": "2026-11-23T00:56:05.334Z",
+      "sessionId": "session_2",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwsk1m1ij606",
+      "type": "break_started",
+      "timestamp": "2026-11-23T00:56:05.334Z",
+      "sessionId": "session_2",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 2,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsk817bc6mb",
+      "type": "break_completed",
+      "timestamp": "2026-11-23T01:01:04.919Z",
+      "sessionId": "session_2",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwskit3hafbs",
+      "type": "focus_started",
+      "timestamp": "2026-11-23T01:09:27.629Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 3,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwskkhej1obz",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:10:45.787Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kenapa sebelum edit, skala objek harus permanen dulu? kalau langsung diedit tanpa itu apa efeknya?",
+        "tags": [
+          "tag_mwsk060ugg1l",
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ]
+      }
+    },
+    {
+      "id": "event_mwskn47xnsds",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:12:48.669Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "edit mode",
+        "content": "untuk mengedit objek, kita harus pindah dulu dari objek mode ke edit mode\n\nklik objek yang mau diedit\nlalu klik Tab untuk masuk ke edit mode",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwskqjllc8kp",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:15:28.569Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "setiap objek 3d tersusun dari permukaan, garis tepi dan titik sudut\n\nuntuk memilih :\npermukaan : 3\ngaris tepi : 2\ntitik sudut : 1\n\neditnya menggunakan tools tambahan yang ada di edit mode seperti ekstrude, inset, bevel dan lain sebagainya.",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwskrhfghil6",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:16:12.412Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "bevel : ctrl + b",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwskuu2g72u6",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:18:48.760Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "bevel",
+        "content": "bevel : ctrl + b\ngeser kursor untuk mengatur ukuran bevel\nscroll untuk menambah/mengurangi jumlah segment\nklik kiri kalau sudah ok\n\nmengatur bevel juga bisa di operation panel",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwskyqesmozs",
+      "type": "focus_paused",
+      "timestamp": "2026-11-23T01:21:50.644Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwsm60l4r46i",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-23T01:55:30.040Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwsm7jclmg0o",
+      "type": "focus_paused",
+      "timestamp": "2026-11-23T01:56:41.013Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwsm9ei6j6i8",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-23T01:58:08.046Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwsmbjsegfk3",
+      "type": "note_created",
+      "timestamp": "2026-11-23T01:59:48.206Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "rotate",
+        "content": "tekan r untuk melakukan rotasi\nkalau sudah aktif\nseperti biasa, kita bisa kunci di sumbu x,y  atau z\natau kita bisa kunci di semua sumbu kecuali x, y atau z\n\ncontoh\nrotate lalu kunci di sumbu y\nr > y\n\nrotate kecuali sumbu y\nr > shift + y",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmdks2q4o0",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:01:22.802Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "rotate bisa langsung kita tambah nilainya\ncontoh, kita mau rotate sumbu x 90 derajat\n\nr > x > 90",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmfhq1b2ew",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:02:52.153Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "alt + z : xray mode",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmgftbotda",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:03:36.335Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "shift + d : duplikat object",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmj25nn3lc",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:05:38.603Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "collection",
+        "content": "select dulu beberapa objek\nklik m untuk memunculkan menu move > pilih new collection",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmm2p9mu07",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:07:59.278Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "title": "boolean modifier",
+        "content": "klik objek > properties > add modifier > boolean > apply",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmo3haob3e",
+      "type": "focus_completed",
+      "timestamp": "2026-11-23T02:09:33.598Z",
+      "sessionId": "session_3",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwsmo3hawiwk",
+      "type": "break_started",
+      "timestamp": "2026-11-23T02:09:33.598Z",
+      "sessionId": "session_3",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 3,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsmpy3iu7if",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:10:59.934Z",
+      "sessionId": "session_3",
+      "phase": "break",
+      "data": {
+        "title": "loop cut",
+        "content": "arahkan kursor ke objek > tekan ctrl + r  untuk membuat cut > scroll menambahkan/mengurangi jumlah loop > klik kanan > kalau gak mau mengubah posisinya, klik esc",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmrwnkynra",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:12:31.376Z",
+      "sessionId": "session_3",
+      "phase": "break",
+      "data": {
+        "title": "loop selection",
+        "content": "tahan alt > pilih salah satu baris\n\nkalau mau memilih lebih dari satu baris,\ntahan alt + tahan shift > pilih garis garis yang mau dipilih",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmthy96hst",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:13:45.633Z",
+      "sessionId": "session_3",
+      "phase": "break",
+      "data": {
+        "title": "menghilangkan garis",
+        "content": "select garis dengan loop selection > tekan x > desolve edge",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmuiqjjwys",
+      "type": "break_completed",
+      "timestamp": "2026-11-23T02:14:33.307Z",
+      "sessionId": "session_3",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsmwxiod33f",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:16:25.776Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "tool inset",
+        "content": "tekan i > geser kursor untuk mengatur besar permukaan > klik kiri untuk ok.",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsmzvpll9se",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:18:43.401Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "tool extrude",
+        "content": "pilih permukaan yang mau digunakan\nbisa pakai loop selection untuk permukaan\n\nlalu aktifkan extrude dengan menekan e > geser permukaan kedalam sedikit",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsn34dji49w",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:21:14.599Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "bevel",
+        "content": "clamp overlap bisa dicentang saat melakukan bevel supaya gak ada garis yang tabrakan",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsnbw2asvkn",
+      "type": "note_created",
+      "timestamp": "2026-11-23T02:28:03.730Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=JGF5ie2EkUg&t=927s",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsueol1lngz",
+      "type": "focus_started",
+      "timestamp": "2026-11-23T05:46:11.317Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 4,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwsuk5swr8g0",
+      "type": "note_created",
+      "timestamp": "2026-11-23T05:50:26.912Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "shade smooth vs shade auto smooth apa bedanya?",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db",
+          "tag_mwsk060ugg1l"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsup9gxsuae",
+      "type": "note_created",
+      "timestamp": "2026-11-23T05:54:24.945Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "subdivision surface",
+        "content": "membuat objek jadi lebih high res dan mengurangi patah patah",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsuvg7to264",
+      "type": "note_created",
+      "timestamp": "2026-11-23T05:59:13.625Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "mirror modifier",
+        "content": "mirror modifier adalah untuk membuat sisi lain dari objek",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsv042z8uk8",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:02:51.179Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "g : grab berfungsi memindahkan objek",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsv4he2dsrv",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:06:15.050Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "membuat curve supaya punya volume",
+        "content": "klik curve > klik object data properties > geometry > bevel > atur nilai Dept",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsv5wnipw4o",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:07:21.486Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "mengubah curve jadi mesh",
+        "content": "select objek > klik kanan > convert to > mesh",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsv8ghj7izn",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:09:20.503Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "f : menambahkan Face baru",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsv9vbtybo4",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:10:26.393Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "title": "memisahkan bagian yang terpilih jadi objek baru",
+        "content": "tekan p > pilih selection",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwsvatzz3m6x",
+      "type": "focus_completed",
+      "timestamp": "2026-11-23T06:11:11.327Z",
+      "sessionId": "session_4",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwsvatzzfjie",
+      "type": "break_started",
+      "timestamp": "2026-11-23T06:11:11.327Z",
+      "sessionId": "session_4",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 4,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwsvbhd8og80",
+      "type": "break_stopped",
+      "timestamp": "2026-11-23T06:11:41.612Z",
+      "sessionId": "session_4",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mwsvczjxjcpe",
+      "type": "note_created",
+      "timestamp": "2026-11-23T06:12:51.837Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=JGF5ie2EkUg&t=1258s",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4dqlsyyu2",
+      "type": "focus_started",
+      "timestamp": "2026-11-24T03:13:09.616Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 5,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwu4jd6nwgmz",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:17:32.159Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "proporsional editing",
+        "content": "o = mengaktifkan proporsional editing",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4kbjva5th",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:18:16.699Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "proporsional editing",
+        "content": "mengecilkan dan memperbesar area proporsional editing bisa menggunakan scroll mouse",
+        "tags": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4qqq4ck4a",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:23:16.300Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "parent object",
+        "content": "mengaitkan semua objek ke satu induk objek",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4s3c1p898",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:24:19.297Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "parent objek",
+        "content": "ctrl + p : menampilkan menu parent",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4twzpfouq",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:25:44.389Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "bedanya parent objek (ctrl + p) dengan ctrl + j apa?",
+        "tags": [
+          "tag_mwsk060ugg1l",
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu4z61r1bwh",
+      "type": "focus_paused",
+      "timestamp": "2026-11-24T03:29:49.407Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwu5052gp2i9",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-24T03:30:34.792Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwu54oh9o5fb",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:34:06.573Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "title": "link material",
+        "content": "menghubungkan satu material ke banyak objek",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu5auvrqaha",
+      "type": "focus_completed",
+      "timestamp": "2026-11-24T03:38:54.807Z",
+      "sessionId": "session_5",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwu5auvs554o",
+      "type": "break_started",
+      "timestamp": "2026-11-24T03:38:54.808Z",
+      "sessionId": "session_5",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 5,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwu5ha713o16",
+      "type": "break_completed",
+      "timestamp": "2026-11-24T03:43:54.589Z",
+      "sessionId": "session_5",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwu5v8dml4lg",
+      "type": "note_created",
+      "timestamp": "2026-11-24T03:54:45.418Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "texture pain",
+        "content": "memperluas area yang bisa dipilih dalam edit mode, bisa pakai ctrl + nupad+/numpad-",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwu61onanqtp",
+      "type": "focus_started",
+      "timestamp": "2026-11-24T03:59:46.438Z",
+      "sessionId": "session_6",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 6,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwu69vluzqyo",
+      "type": "focus_paused",
+      "timestamp": "2026-11-24T04:06:08.706Z",
+      "sessionId": "session_6",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwu6oez6htpm",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-24T04:17:26.994Z",
+      "sessionId": "session_6",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwu7cdk5ac77",
+      "type": "focus_completed",
+      "timestamp": "2026-11-24T04:36:04.901Z",
+      "sessionId": "session_6",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwu7cdk58wpv",
+      "type": "break_started",
+      "timestamp": "2026-11-24T04:36:04.901Z",
+      "sessionId": "session_6",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 6,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwu7isy9glf2",
+      "type": "break_completed",
+      "timestamp": "2026-11-24T04:41:04.785Z",
+      "sessionId": "session_6",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwumw1qaesf2",
+      "type": "reminder_created",
+      "timestamp": "2026-11-24T11:51:16.930Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "perbaikan karakter slime",
+        "content": "- buat supaya nempel matanya\n- buat supaya lebih mirip referensi di saikyo no majo dan slime taoshite aja\n- buat supaya slime ada gradiasinya (supaya lebih mirip slime)",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ],
+        "method": "next_focus_session",
+        "scheduledAt": null
+      }
+    },
+    {
+      "id": "event_mwvwhfb41en6",
+      "type": "focus_started",
+      "timestamp": "2026-11-25T09:07:37.024Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 7,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwvwhfbaqqjh",
+      "type": "reminder_notified",
+      "timestamp": "2026-11-25T09:07:37.030Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "ref": "event_mwumw1qaesf2"
+      }
+    },
+    {
+      "id": "event_mwvx4vpkbqs0",
+      "type": "focus_paused",
+      "timestamp": "2026-11-25T09:25:51.368Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwvx56tr5ova",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-25T09:26:05.775Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwvx75u90ibb",
+      "type": "focus_tagged",
+      "timestamp": "2026-11-25T09:27:37.809Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "tagIds": [
+          "tag_mwsi68lwf6db"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwvx795l58ai",
+      "type": "tag_created",
+      "timestamp": "2026-11-25T09:27:42.105Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "tagId": "tag_mwvx795lnn7p",
+        "name": "belajarGodot"
+      }
+    },
+    {
+      "id": "event_mwvx795ne83h",
+      "type": "focus_tagged",
+      "timestamp": "2026-11-25T09:27:42.107Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwvx8j1bsgbd",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:28:41.567Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "title": "susunan folder di godot",
+        "content": "res\n-> Assets\n-> Scenes",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvx90zk5hpt",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:29:04.832Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "add child node : ctrl + a",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvx934tbnrf",
+      "type": "reminder_completed",
+      "timestamp": "2026-11-25T09:29:07.613Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "ref": "event_mwumw1qaesf2"
+      }
+    },
+    {
+      "id": "event_mwvxdh15nvez",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:32:32.249Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "staticbody3d -> harus ada CollisionShape3D",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwvxdw01yly7",
+      "type": "focus_completed",
+      "timestamp": "2026-11-25T09:32:51.649Z",
+      "sessionId": "session_7",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwvxdw01f7iq",
+      "type": "break_started",
+      "timestamp": "2026-11-25T09:32:51.649Z",
+      "sessionId": "session_7",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 7,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwvxkbegsn4d",
+      "type": "break_completed",
+      "timestamp": "2026-11-25T09:37:51.544Z",
+      "sessionId": "session_7",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwvxljuxhv3i",
+      "type": "focus_started",
+      "timestamp": "2026-11-25T09:38:49.161Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 8,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwvxrhk3th65",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:43:26.115Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "navigasi godot",
+        "content": "klik tengah : putar\nklik kanan : pen\nklik kanan + awsd : pov bergerak\nklik kanan + scroll mouse : menambah kecepatan saat pov bergerak\nscroll : zoom in/out kamera",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvxtmrelw7p",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:45:06.170Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "apakah harus ada 3 node untuk membentuk suatu objek di godot seperti staticBody3D, CollisionShape3D dan MeshInstance3D?. fungsinya masing masing apa?",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db",
+          "tag_mwsk060ugg1l"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvxybzpmujx",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:48:45.493Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "use snap : y\n\nini untuk membuat posisi perpindahan lebih presisi tanpa koma",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvxzjfgy827",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:49:41.788Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kita bisa memindahkan objek seperti menggunakan snap hanya dengan menekan CTRL saat memindahkan objek",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwvy0sv2tlnl",
+      "type": "focus_paused",
+      "timestamp": "2026-11-25T09:50:40.670Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwvy2dcc1ur7",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-25T09:51:53.868Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwvy3uplilzv",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:53:03.033Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "di game 3d kita butuh cahaya untuk merender objek 3d",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwvy57azpkd2",
+      "type": "note_created",
+      "timestamp": "2026-11-25T09:54:06.011Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "DirectionalLight3D",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwvyj9c6j90m",
+      "type": "focus_completed",
+      "timestamp": "2026-11-25T10:05:01.840Z",
+      "sessionId": "session_8",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwvyj9chtudp",
+      "type": "break_started",
+      "timestamp": "2026-11-25T10:05:01.841Z",
+      "sessionId": "session_8",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 8,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwvypohp5bnd",
+      "type": "break_completed",
+      "timestamp": "2026-11-25T10:10:01.405Z",
+      "sessionId": "session_8",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwwysxwogtby",
+      "type": "focus_started",
+      "timestamp": "2026-11-26T03:00:19.753Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 9,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwwyttjs7u5z",
+      "type": "focus_paused",
+      "timestamp": "2026-11-26T03:01:00.760Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwwyzh5vnfer",
+      "type": "focus_resumed",
+      "timestamp": "2026-11-26T03:05:24.643Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mwwz7urnolei",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:11:55.523Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "CharacterBody3D -> tidak dikontrol dengan physics engine yang mana berbeda dengan rigid body (kalau kita gak apa apakan, dia akan jatuh). tetapi kalau CharacterBody3D  ini dia akan bergerak sesuai dengan apa yang kita perintahkan",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwwza7oatjno",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:13:45.562Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kita bisa membuat pivot dengan node3d -> pivot ini adalah untuk menentukan mana sisi depan dari sebuah objek",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwwzd8s5i76g",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:16:06.965Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "collision shape pada character body 3d dibuat supaya salah satunya supaya karakter kita bisa berdiri dilantai (tidak tembus)",
+        "tags": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ]
+      }
+    },
+    {
+      "id": "event_mwwzfu9349bb",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:18:08.103Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "di menu Create New Node -> sebelah kiri bawah ada kolom Recent. ini untuk melihat node node yang sudah kita gunakan sebelumnya.",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwwzk2og6iq6",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:21:25.648Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kalau membuat collision shape jangan terlalu besar, misal kita membuat shape yang melebihi besar karakter, misal dibagian bawahnya kebanyakan, nanti dia akan melayang",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwwzuqligrfd",
+      "type": "focus_completed",
+      "timestamp": "2026-11-26T03:29:43.206Z",
+      "sessionId": "session_9",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwwzuqlicd1b",
+      "type": "break_started",
+      "timestamp": "2026-11-26T03:29:43.206Z",
+      "sessionId": "session_9",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 9,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwwzwflgk2e4",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:31:02.260Z",
+      "sessionId": "session_9",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "project setting -> input map : untuk menambahkan tombol tombol yang digunakan dalam permainan, setiap input bisa diisi lebih dari 1 tombol",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwwzxamkd6oh",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:31:42.476Z",
+      "sessionId": "session_9",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "input map bisa menerima berbagai macam input, dari keyboard, mouse, joystick dan lainnya",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwwzyq0u70s4",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:32:49.086Z",
+      "sessionId": "session_9",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "input map juga punya settingan bawaan dari godot",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwx0162d345h",
+      "type": "break_completed",
+      "timestamp": "2026-11-26T03:34:43.189Z",
+      "sessionId": "session_9",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwx06dtq7uhi",
+      "type": "focus_started",
+      "timestamp": "2026-11-26T03:38:46.526Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 10,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwx08hlkwfi5",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:40:24.728Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "attach script harus di character body 3d",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwx0hfauu1p1",
+      "type": "tag_created",
+      "timestamp": "2026-11-26T03:47:21.654Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "tagId": "tag_mwx0hfau8wsb",
+        "name": "belajarGDScript"
+      }
+    },
+    {
+      "id": "event_mwx0k0mxdxxb",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:49:22.617Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "@export digunakan untuk menambahkan variabel ke luar (inspector) -> berguna saat debuging atau saat test game kita\n\nkalau tidak menggunakan ini, kita harus mengganti isi dari variabel dengan menggantinya langsung di code dan harus restart game setiap ada perubahan code\n\nmenggunakan export kita bisa mengubah isi dari variable tanpa harus restart gamenya",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db",
+          "tag_mwx0hfau8wsb"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx0m51dxl6d",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:51:01.633Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "membuat variable",
+        "content": "membuat variable export\n@export var nama_variable = value_variable\n\nmembuat variable private\nvar nama_variable = value_variable",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx0n4itlmb7",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:51:47.622Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "membuat fungsi",
+        "content": "func nama_fungsi :",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwx0hfau8wsb",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx0nznqkmqr",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:52:27.974Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "contoh fungsi bawaan",
+        "content": "func _physics_process(delta: float) -> void:",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx0tthtvrsd",
+      "type": "note_created",
+      "timestamp": "2026-11-26T03:56:59.921Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "contoh syntax perkondisian if",
+        "content": "if Input.is_action_pressed(\"move_kiri\")\n\nif : -> syntax perkondisian\ninput.is_action_pressed()  -> bawaan godot\n\"move_kiri\" -> adalah tombol yang sudah disetting di input map",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx0ze4amwol",
+      "type": "note_created",
+      "timestamp": "2026-11-26T04:01:19.930Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "posisi :\nkita bisa mengatur posisi dengan coding berdasarkan titik koordinat di godot.\nmisal kita mau karakter kekiri dan kekanan, jadi kita mainkan posisi karakter pada sumbu x, kalau kita kurangi maka dia akan kekiri, kalau kita tambah dia akan kekanan.\n\nkalau z depan mines belakang dia akan plus\njadi hati hati pada sumbu z, soalnya seringkali tertukar",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx12j7iqgvu",
+      "type": "focus_completed",
+      "timestamp": "2026-11-26T04:03:46.494Z",
+      "sessionId": "session_10",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwx12j7ivijt",
+      "type": "break_started",
+      "timestamp": "2026-11-26T04:03:46.494Z",
+      "sessionId": "session_10",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 10,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwx15vkmqxsl",
+      "type": "note_created",
+      "timestamp": "2026-11-26T04:06:22.486Z",
+      "sessionId": "session_10",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "dalam GDScript itu aturannya mirip dengan python\nada bagian yang namanya scope, yaitu tab(indentasi) yang ada pada code",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwx18vkp284u",
+      "type": "note_created",
+      "timestamp": "2026-11-26T04:08:42.457Z",
+      "sessionId": "session_10",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "Vector3.ZERO = (0.0, 0.0, 0.0)",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwx18ymlxbzn",
+      "type": "break_completed",
+      "timestamp": "2026-11-26T04:08:46.413Z",
+      "sessionId": "session_10",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mwx1cd0cphgz",
+      "type": "note_created",
+      "timestamp": "2026-11-26T04:11:25.020Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=SQSVQ_7eLJ0&t=767s",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxqx8nnu7i5",
+      "type": "focus_started",
+      "timestamp": "2026-11-26T16:07:29.555Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 11,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mwxr4i6j2n4d",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:13:08.491Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "normalized() = supaya saat kita berjalan secara diagonal, kecepatannya tidak berbeda",
+        "tags": [
+          "tag_mwx0hfau8wsb",
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mwxr64hjxyt5",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:14:24.055Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "menambahkan pivot kedalam code\ncaranya dengan mengetik tanda $ di script, nanti akan ada pilihan pivot\natau kita bisa seret pivot yang ada di node scene, seret ke code",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxr8auxpi2v",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:16:05.625Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "$Pivot.basis = Basis.looking_at(direction)\n\nadalah code untuk menentukan kearah mana player menghadap",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrawqqipxr",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:18:07.298Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "if not is_on_floor():\nnot ->untuk mendeklarasikan not/lawan dari  perintah setelahnya\nis_on_floor() -> fungsi bawaan godot yang memeriksa apakah objek ada di lantai atau tidak",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrfdj9u6y3",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:21:35.685Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "delta = waktu per second",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrfxaozcfb",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:22:01.296Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "perhitungan dalam code GDScript harus tau PEMDAS",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrkfwiuani",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:25:32.034Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "move_and_slide() = metode bawaan characterBody untuk menggerakan velocity",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrtdu21mp4",
+      "type": "focus_completed",
+      "timestamp": "2026-11-26T16:32:29.258Z",
+      "sessionId": "session_11",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mwxrtdu23k3e",
+      "type": "break_started",
+      "timestamp": "2026-11-26T16:32:29.258Z",
+      "sessionId": "session_11",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 11,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mwxrylo22ylz",
+      "type": "note_created",
+      "timestamp": "2026-11-26T16:36:32.690Z",
+      "sessionId": "session_11",
+      "phase": "break",
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=SQSVQ_7eLJ0&t=1543s",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mwxrzdr6pt06",
+      "type": "break_stopped",
+      "timestamp": "2026-11-26T16:37:09.090Z",
+      "sessionId": "session_11",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx0ex8qgdv5x",
+      "type": "focus_started",
+      "timestamp": "2026-11-28T12:54:52.792Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 12,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx0f0zplwqqa",
+      "type": "note_created",
+      "timestamp": "2026-11-28T12:57:47.721Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kita bisa mengatur tampilan 3d viewport dengan menekan tombol view di kanan atas layar 3d view port",
+        "tags": [
+          "tag_mwvx795lnn7p",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mx0fafq0olpg",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:05:08.376Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "camerapivot ada, salah satunya berfungsi untuk membantu mengatur arah dari camera.",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0fd9292zvt",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:07:19.713Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "di camera ada settingan \nprojection : orthogonal -> untuk membuat tampilan lebih merata sampai keujung kamera",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0ffb6ynnph",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:08:55.786Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "bedanya kelihatan dari bentuk kamera juga, kalau perspective -> bentuknya seperti limas\nkalau orthogonal -> bentuknya kotak",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0fjt9f8wyl",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:12:25.827Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "menambahkan komentar pada code bisa dengan menambahkan # diawal baris code\ncontoh :\n#ini adalah contoh\n\nbaris yang dianggap komentar, akan langsung dilewati dan tidak akan dieksekusi sebagai program",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0fl7xon7pe",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:13:31.500Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "menambahkan komentar bisa dengan shortcut \nctrl + /",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0fnn6uboc0",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:15:24.582Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "normalize, membantu movement,\nmisal kalau kita berjalan ke kiri kecepatannya 10, katas kecepatannya 10, maka kalau gak pakai normalize maka kecepatannya saat player bergerak kearah diagonal bisa jadi kecepatan kiri + kecepatan kanan secara bersamaan (10 + 10).",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0fp4ujtlzg",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:16:34.123Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "perintah pivot.basis adalah untuk membantu mengarahkan bagian objek yang dianggap sebagai bagian depan agar selalu mengikuti arah geraknya",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0frl0p6se2",
+      "type": "note_created",
+      "timestamp": "2026-11-28T13:18:28.393Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "target velocity diperlukan untuk menentukan direction dikali speed",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx0ftdvcxuzr",
+      "type": "focus_completed",
+      "timestamp": "2026-11-28T13:19:52.440Z",
+      "sessionId": "session_12",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx0ftdvc2t59",
+      "type": "break_started",
+      "timestamp": "2026-11-28T13:19:52.440Z",
+      "sessionId": "session_12",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 12,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx0ftllm8iow",
+      "type": "break_stopped",
+      "timestamp": "2026-11-28T13:20:02.458Z",
+      "sessionId": "session_12",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx1k175jcgy0",
+      "type": "focus_started",
+      "timestamp": "2026-11-29T08:05:41.623Z",
+      "sessionId": "session_13",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 13,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx1khgt6ha5m",
+      "type": "note_created",
+      "timestamp": "2026-11-29T08:18:20.634Z",
+      "sessionId": "session_13",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "saya belajar dari dokumentasi godot membuat game 3d.\nnah disitu, player itu pakai collision yang bola, sedangkan mob/musuhnya pakai collision yang box, kenapa? apa ada keuntungannya?",
+        "tags": [
+          "tag_mwsk060ugg1l",
+          "tag_mwvx795lnn7p"
+        ]
+      }
+    },
+    {
+      "id": "event_mx1kj5l9w3ln",
+      "type": "note_created",
+      "timestamp": "2026-11-29T08:19:39.405Z",
+      "sessionId": "session_13",
+      "phase": "focus",
+      "data": {
+        "title": "collision box",
+        "content": "untuk mengatur lebar collision, pada beberapa bentuk (contohnya box) kita bisa menyamakan sisi kiri dan kanan dengan menarik salah satu sisi sambil menekan tombol alt",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx1kxcck0cq2",
+      "type": "focus_completed",
+      "timestamp": "2026-11-29T08:30:41.348Z",
+      "sessionId": "session_13",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx1kxccl5j4e",
+      "type": "break_started",
+      "timestamp": "2026-11-29T08:30:41.349Z",
+      "sessionId": "session_13",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 13,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx1l06g1e21r",
+      "type": "note_created",
+      "timestamp": "2026-11-29T08:32:53.665Z",
+      "sessionId": "session_13",
+      "phase": "break",
+      "data": {
+        "title": "VisibleOnScreenNotifier3D",
+        "content": "ini pemberitahuan kalau objek keluar kamera",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx1l3rh94s81",
+      "type": "break_completed",
+      "timestamp": "2026-11-29T08:35:40.893Z",
+      "sessionId": "session_13",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mx1lmfbz4ck3",
+      "type": "focus_started",
+      "timestamp": "2026-11-29T08:50:11.615Z",
+      "sessionId": "session_14",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 14,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx1lv8a67ee1",
+      "type": "note_created",
+      "timestamp": "2026-11-29T08:57:02.382Z",
+      "sessionId": "session_14",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "queue_free() -> perintah untuk menghapus node dari scene",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx1m4vwmusci",
+      "type": "note_created",
+      "timestamp": "2026-11-29T09:04:32.902Z",
+      "sessionId": "session_14",
+      "phase": "focus",
+      "data": {
+        "title": "signal",
+        "content": "di VisibleOnScreenNotifier3D kita bisa menggunakan signals\nsignals ada di menu sebelah kanan persis disebelah kanan inspector\n\ncara pakainya -> pilih signals yang dibutuhkan, klik kanan/double klik -> klik connect -> koneksikan ke node (sekarang contohnya ada di characterbody3d) -> klik connect\n\nsetelahnya function baru akan muncul di script kita sesuai signal yang kita connect kan",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx1m5zbtjbpp",
+      "type": "note_created",
+      "timestamp": "2026-11-29T09:05:23.993Z",
+      "sessionId": "session_14",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "not used parameter itu bisa dihilangkan dengan menambahkan underscore (_) diawal nama parameter contoh : _parameter",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx1mikplx57v",
+      "type": "focus_completed",
+      "timestamp": "2026-11-29T09:15:11.577Z",
+      "sessionId": "session_14",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx1mikpll587",
+      "type": "break_started",
+      "timestamp": "2026-11-29T09:15:11.577Z",
+      "sessionId": "session_14",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 14,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx1mkufwpqa4",
+      "type": "break_paused",
+      "timestamp": "2026-11-29T09:16:57.500Z",
+      "sessionId": "session_14",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx1mkwsxwuh8",
+      "type": "break_resumed",
+      "timestamp": "2026-11-29T09:17:00.561Z",
+      "sessionId": "session_14",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx1mld12idkv",
+      "type": "break_stopped",
+      "timestamp": "2026-11-29T09:17:21.590Z",
+      "sessionId": "session_14",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx3570j18gov",
+      "type": "focus_started",
+      "timestamp": "2026-11-30T10:45:51.085Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 15,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx35d1bh1owq",
+      "type": "note_created",
+      "timestamp": "2026-11-30T10:50:32.045Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "title": "mengatur besar viewport",
+        "content": "1152x648 ke720x540\n\ncaranya klik project -> project setting -> general -> display -> window\nubah size -> viewport width dan viewport heightnya bisa diubah -> close",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx35e5wi50kx",
+      "type": "note_created",
+      "timestamp": "2026-11-30T10:51:24.642Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "pertanyaan, apakah dengan mengatur besar viewport ini akan mempengaruhi performa? kalau ya, seperti apa, seberapa besar pengaruhnya?",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx35nrdqziha",
+      "type": "note_created",
+      "timestamp": "2026-11-30T10:58:52.382Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "title": "membuat spawn path",
+        "content": "jalur spawn musuh\nkita bisa menambahkan placeholder cylinders (dibuat dari meshinstance)  sebagai guide untuk kita menambahkan path nya nanti\n\nmembuatnya :\nbuat node3d -> ubah namanya jadi cylinder\ndidalamnya tambahkan meshinstance3d",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx35oaoxo3n7",
+      "type": "note_created",
+      "timestamp": "2026-11-30T10:59:17.409Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "menduplikat objek bisa dengan menggunakan\nctrl + d",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx35wnujf078",
+      "type": "note_created",
+      "timestamp": "2026-11-30T11:05:47.707Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "title": "menambahkan warna",
+        "content": "mesh -> material -> new standarmaterial3d -> kilk gambar bola sebelah material -> albedo -> rubah warnanya.",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx3635mt5g62",
+      "type": "focus_completed",
+      "timestamp": "2026-11-30T11:10:50.693Z",
+      "sessionId": "session_15",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx3635mtbhxs",
+      "type": "break_started",
+      "timestamp": "2026-11-30T11:10:50.693Z",
+      "sessionId": "session_15",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 15,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx366u4tfsej",
+      "type": "note_created",
+      "timestamp": "2026-11-30T11:13:42.413Z",
+      "sessionId": "session_15",
+      "phase": "break",
+      "data": {
+        "title": "",
+        "content": "tambahkan path3d -> di viewport bagian atas ada menu tambahan, klik add point -> klik di keempat titik yang sudah diberi tanda bantu, setelah selesai klik close curve",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx366zocy6lz",
+      "type": "note_created",
+      "timestamp": "2026-11-30T11:13:49.596Z",
+      "sessionId": "session_15",
+      "phase": "break",
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=RM2bCXbvLTo&list=PLtwD_Y7SI9ES0Ho66ZpNIqiwqGDd22PTz&index=5&t=528s",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx367kksaink",
+      "type": "break_stopped",
+      "timestamp": "2026-11-30T11:14:16.684Z",
+      "sessionId": "session_15",
+      "phase": "break",
+      "data": {}
+    }
+  ]
+}
