@@ -4,7 +4,10 @@
     "focusDuration": 25,
     "breakDuration": 5,
     "theme": "auto",
-    "timerTags": []
+    "timerTags": [
+      "tag_mwsi68lwf6db",
+      "tag_mwvx795lnn7p"
+    ]
   },
   "tags": [
     {
@@ -26,6 +29,14 @@
     {
       "id": "tag_mwx0hfau8wsb",
       "name": "belajarGDScript"
+    },
+    {
+      "id": "tag_mx4c2bsckbt9",
+      "name": "devlog"
+    },
+    {
+      "id": "tag_mx4c32tmp5io",
+      "name": "project001"
     }
   ],
   "events": [
@@ -2472,6 +2483,351 @@
       "timestamp": "2026-11-30T11:14:16.684Z",
       "sessionId": "session_15",
       "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx4c2bsc1icg",
+      "type": "tag_created",
+      "timestamp": "2026-12-01T06:45:55.884Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "tagId": "tag_mx4c2bsckbt9",
+        "name": "devlog"
+      }
+    },
+    {
+      "id": "event_mx4c32tmxg12",
+      "type": "tag_created",
+      "timestamp": "2026-12-01T06:46:30.922Z",
+      "sessionId": null,
+      "phase": null,
+      "data": {
+        "tagId": "tag_mx4c32tmp5io",
+        "name": "project001"
+      }
+    },
+    {
+      "id": "event_mx4c35ybzk9w",
+      "type": "focus_started",
+      "timestamp": "2026-12-01T06:46:34.979Z",
+      "sessionId": "session_16",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 16,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mx4c2bsckbt9",
+          "tag_mx4c32tmp5io"
+        ],
+        "tagId": "tag_mx4c2bsckbt9"
+      }
+    },
+    {
+      "id": "event_mx4czb3b0xee",
+      "type": "focus_completed",
+      "timestamp": "2026-12-01T07:11:34.631Z",
+      "sessionId": "session_16",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx4czb3byd70",
+      "type": "break_started",
+      "timestamp": "2026-12-01T07:11:34.631Z",
+      "sessionId": "session_16",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 16,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx4d5qkl8tuh",
+      "type": "break_completed",
+      "timestamp": "2026-12-01T07:16:34.629Z",
+      "sessionId": "session_16",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mx4dd21crkkf",
+      "type": "focus_started",
+      "timestamp": "2026-12-01T07:22:16.080Z",
+      "sessionId": "session_17",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 17,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mx4c2bsckbt9",
+          "tag_mx4c32tmp5io"
+        ],
+        "tagId": "tag_mx4c2bsckbt9"
+      }
+    },
+    {
+      "id": "event_mx4e976nbccn",
+      "type": "focus_completed",
+      "timestamp": "2026-12-01T07:47:15.743Z",
+      "sessionId": "session_17",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx4e976n1j8d",
+      "type": "break_started",
+      "timestamp": "2026-12-01T07:47:15.743Z",
+      "sessionId": "session_17",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 17,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx4efmnr9y1j",
+      "type": "break_completed",
+      "timestamp": "2026-12-01T07:52:15.735Z",
+      "sessionId": "session_17",
+      "phase": "break",
+      "data": {
+        "actualDuration": 5
+      }
+    },
+    {
+      "id": "event_mx50nkvgamzc",
+      "type": "focus_started",
+      "timestamp": "2026-12-01T18:14:18.220Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 18,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx50uzzscleo",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:20:04.408Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "secara default, objek di blender ukurannya lebih besar dari manusia pada umumnya.\njadi harus dikecilkan dulu supaya bisa menyeimbangkan tampilan",
+        "tags": [
+          "tag_mwsi64tafvk7",
+          "tag_mwsi68lwf6db"
+        ]
+      }
+    },
+    {
+      "id": "event_mx50yzqzkxxw",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:23:10.715Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "proportional editing",
+        "content": "untuk mempengaruhi perubahan bentuk di area sekitar titik objek yang dipilih saat edit mode",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx512k8sl762",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:25:57.244Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "proportional editing setting",
+        "content": "kita bisa klik connected only untuk membuat titik yang terdapat dalam hanya satu objek yang sama bisa dipengaruhi",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx51ekl6t87k",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:35:17.562Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "sculp mode",
+        "content": "untuk menambahkan texture atau mengukir juga bisa",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx51funb7imk",
+      "type": "focus_paused",
+      "timestamp": "2026-12-01T18:36:17.255Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mx51iolpw43q",
+      "type": "focus_resumed",
+      "timestamp": "2026-12-01T18:38:29.389Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {}
+    },
+    {
+      "id": "event_mx51kkenh35x",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:39:57.263Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "dyntopo",
+        "content": "karena sculp mode ini gak terlalu kelihatan, jadi kita butuh yang namanya dyntopo",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx51minxi07r",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:41:28.317Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "title": "",
+        "content": "kalau kita memahat gitu, kita bisa pencet ctrl untuk sebaliknya",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx51mk1dwed0",
+      "type": "focus_completed",
+      "timestamp": "2026-12-01T18:41:30.097Z",
+      "sessionId": "session_18",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx51mk1d4s8q",
+      "type": "break_started",
+      "timestamp": "2026-12-01T18:41:30.097Z",
+      "sessionId": "session_18",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 18,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx51pk8y8tib",
+      "type": "note_created",
+      "timestamp": "2026-12-01T18:43:50.338Z",
+      "sessionId": "session_18",
+      "phase": "break",
+      "data": {
+        "title": "last checkpoint",
+        "content": "https://www.youtube.com/watch?v=c8t4UjSjQd0&list=PLsGl9GczcgBvfCQL83JZO_OPGgjn12yuh&t=444s",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx51pyu0xhxy",
+      "type": "break_stopped",
+      "timestamp": "2026-12-01T18:44:09.240Z",
+      "sessionId": "session_18",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx5r2qqcqxt4",
+      "type": "focus_started",
+      "timestamp": "2026-12-02T06:33:55.668Z",
+      "sessionId": "session_19",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 19,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwsi64tafvk7"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx5rak3wlvzh",
+      "type": "note_created",
+      "timestamp": "2026-12-02T06:40:00.332Z",
+      "sessionId": "session_19",
+      "phase": "focus",
+      "data": {
+        "title": "membuat model menjadi low poly style",
+        "content": "modifiers -> decimate",
+        "tags": []
+      }
+    },
+    {
+      "id": "event_mx5ryvt1oo34",
+      "type": "focus_completed",
+      "timestamp": "2026-12-02T06:58:55.237Z",
+      "sessionId": "session_19",
+      "phase": "focus",
+      "data": {
+        "actualDuration": 25
+      }
+    },
+    {
+      "id": "event_mx5ryvt24m04",
+      "type": "break_started",
+      "timestamp": "2026-12-02T06:58:55.238Z",
+      "sessionId": "session_19",
+      "phase": "break",
+      "data": {
+        "sessionNumber": 19,
+        "plannedDuration": 5
+      }
+    },
+    {
+      "id": "event_mx5rz20vub8v",
+      "type": "break_stopped",
+      "timestamp": "2026-12-02T06:59:03.295Z",
+      "sessionId": "session_19",
+      "phase": "break",
+      "data": {}
+    },
+    {
+      "id": "event_mx5s3gndmlxr",
+      "type": "focus_started",
+      "timestamp": "2026-12-02T07:02:28.873Z",
+      "sessionId": "session_20",
+      "phase": "focus",
+      "data": {
+        "sessionNumber": 20,
+        "plannedDuration": 25,
+        "tagIds": [
+          "tag_mwsi68lwf6db",
+          "tag_mwvx795lnn7p"
+        ],
+        "tagId": "tag_mwsi68lwf6db"
+      }
+    },
+    {
+      "id": "event_mx5s5eqiypjv",
+      "type": "focus_stopped",
+      "timestamp": "2026-12-02T07:03:59.706Z",
+      "sessionId": "session_20",
+      "phase": "focus",
       "data": {}
     }
   ]
